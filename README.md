@@ -163,13 +163,13 @@ with an ESP32 microcontroller. See the [hardware section
 (DIY)](#diy-serial-interface) above for more information about the required
 hardware (ESP32 devboard or a custom cable with a bare ESP32).
 
-* [**iodeo/Minitel-ESP32**](https://github.com/iodeo/Minitel-ESP32) ⭐ 81 | 🐛 1 | 🌐 Python | 📅 2025-10-03 💙 - Iodeo's
+* [**iodeo/Minitel-ESP32**](https://github.com/iodeo/Minitel-ESP32) ⭐ 81 | 🐛 0 | 🌐 Python | 📅 2025-10-03 💙 - Iodeo's
   compilation of code samples for Minitel apps development using ESP32 (Arduino
   or micropython). This is a good start point if you want to use a modified
   ESP32. See also the associated [hackaday project
   page](https://hackaday.io/project/180473/instructions) for instructions.
   [**Telnet
-  Pro**](https://github.com/iodeo/Minitel-ESP32/tree/main/arduino/Minitel1B_Telnet_Pro) ⭐ 81 | 🐛 1 | 🌐 Python | 📅 2025-10-03
+  Pro**](https://github.com/iodeo/Minitel-ESP32/tree/main/arduino/Minitel1B_Telnet_Pro) ⭐ 81 | 🐛 0 | 🌐 Python | 📅 2025-10-03
   💙 is highly recommended, and takes profit from SPIFFS which is a small
   filesystem for Arduino (useful to persist your server list, SSID/WiFi
   credentials...).
@@ -257,7 +257,7 @@ content, some of these projects may or may not be suitable for you.
 
 * [ludosevilla/minipavi](https://github.com/ludosevilla/minipavi) ⭐ 19 | 🐛 0 | 🌐 PHP | 📅 2026-11-09 - MiniPavi gateway, accepting conections from websockets, telnet and RTC/VoIP V23 modems (ie Minitel), giving access to services developped with the minipaviCli SDK.
 
-* [ludosevilla/minipaviCli](https://github.com/ludosevilla/minipaviCli) ⭐ 17 | 🐛 0 | 🌐 PHP | 📅 2026-02-24 - A Minitel
+* [ludosevilla/minipaviCli](https://github.com/ludosevilla/minipaviCli) ⭐ 17 | 🐛 0 | 🌐 PHP | 📅 2026-11-30 - A Minitel
   server SDK allowing to build services around simple HTTP requests and PHP, via a MiniPavi gateway.
 
 * [BwanaFr/minitel-server](https://github.com/BwanaFr/minitel-server) ⭐ 10 | 🐛 0 | 🌐 Python | 📅 2025-01-01 - A small
@@ -299,14 +299,14 @@ from classic ASCII. To produce VDT pages, editors exist, allowing you to find
 the available characters, hexadecimal correspondence for each symbol on screen,
 and write your animations.
 
-* [Zigazou/miedit](https://github.com/Zigazou/miedit) ⭐ 70 | 🐛 7 | 🌐 JavaScript | 📅 2024-02-15 - A browser-based Minitel
+* [Zigazou/miedit](https://github.com/Zigazou/miedit) ⭐ 70 | 🐛 8 | 🌐 JavaScript | 📅 2024-02-15 - A browser-based Minitel
   page editor using Canvas and ES6. [Online editor
   demo](https://minitel.cquest.org)
 
 ### Emulators
 
 * [Zigazou/miedit (emulator
-  section)](https://github.com/Zigazou/miedit/blob/master/EMULATOR.md) ⭐ 70 | 🐛 7 | 🌐 JavaScript | 📅 2024-02-15 - A
+  section)](https://github.com/Zigazou/miedit/blob/master/EMULATOR.md) ⭐ 70 | 🐛 8 | 🌐 JavaScript | 📅 2024-02-15 - A
   Minitel emulator running in the browser.
 
 * [bill-of-materials/docker-miedit-emulator (container)](https://github.com/bill-of-materials/docker-miedit-emulator) ⭐ 0 | 🐛 0 | 🌐 Makefile | 📅 2024-09-28 -
@@ -420,4 +420,4 @@ project is released under the CeCILL-B ([en](./Licence_CeCILL-B_V1-en.txt),
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
